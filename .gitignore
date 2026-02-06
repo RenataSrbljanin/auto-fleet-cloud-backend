@@ -1,0 +1,48 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# Rider / IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+*.env
+*.env.*
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Publish artifacts
+publish/

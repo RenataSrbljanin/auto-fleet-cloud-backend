@@ -1,0 +1,1 @@
+namespace AFC_backend.Domain.FleetAggregate;
